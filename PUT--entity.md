@@ -545,7 +545,7 @@ localhost:3010/entity/:uuid?clientId=id
 
 ### Response
 
-#### Status: 400 Bad Request
+#### Status: 200 OK
 
 ```json
 {
