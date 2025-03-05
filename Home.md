@@ -4,7 +4,7 @@
     
 - Install and run the [Foundry REST Relay Server](https://github.com/JustAnotherIdea/foundryvtt-rest-api-relay)
     
-- Download [Postman](https://www.postman.com/downloads/) and the import the API Test Collection (adding soon) to start testing endpoints.
+- Download [Postman](https://www.postman.com/downloads/) and the import the [Postman API Test Collection](https://raw.githubusercontent.com/JustAnotherIdea/foundryvtt-rest-api-relay/main/Foundry%20REST%20API%20Documentation.postman_collection.json) to start testing endpoints.
     
 
 ---
