@@ -29,15 +29,14 @@ localhost:3010/entity/:uuid?clientId=id
 
 ### Response
 
-#### Status: 400 Bad Request
+#### Status: 200 OK
 
 ```json
 {
-  "requestId": "delete_1741128852112_p5x83ji",
-  "clientId": "foundry-rQLkX9c1U2Tzkyh8",
-  "uuid": "Actor.Z8x2HrpidaGLJhpW",
-  "error": "Entity not found: Actor.Z8x2HrpidaGLJhpW",
-  "message": "Failed to delete entity"
+    "requestId": "delete_1741128863204_waoz8h8",
+    "clientId": "foundry-rQLkX9c1U2Tzkyh8",
+    "uuid": "Actor.bGTFSQJZCIYycF7W",
+    "message": "Entity successfully deleted"
 }
 ```
 
